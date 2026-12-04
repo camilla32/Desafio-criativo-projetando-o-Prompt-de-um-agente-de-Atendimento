@@ -32,12 +32,3 @@ Mesmo operando em ambiente demonstrativo no navegador, o ShopIA implementa boas 
 * **Prevenção contra XSS:** Todas as mensagens renderizadas no chat utilizam `textContent`, evitando a execução de código HTML/JS malicioso.
 * **Controle de Tamanho de Entrada:** Limite máximo de 500 caracteres por mensagem.
 
----
-
-## 🚀 Como Executar o Projeto
-
-Por não depender de frameworks ou servidores externos para rodar a demonstração:
-
-1. Baixe ou clone este repositório:
-   ```bash
-   git clone [https://github.com/seu-usuario/shopia.git](https://github.com/seu-usuario/shopia.git)
